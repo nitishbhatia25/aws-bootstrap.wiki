@@ -8,7 +8,9 @@ If psql is not intalled then install psql using this yum command:
 sudo yum install -y postgresql-libs postgresql
 
 To connect to db use this command to start pqsl session:
+
 psql -h database-instance-1.c1cdckzqi1yl.us-east-2.rds.amazonaws.com -p 5432 -U postgres -W awsbootstrapstagedb
+
 <password> to be entered for database which is not maintained here in wiki as this data is on cloud
 
 Now run all the sql commands you want to run.
